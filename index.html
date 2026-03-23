@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYF | Privacy Policy and Terms &amp; Conditions</title>
+    <style>
+        :root {
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #163047;
+            --muted: #5f7488;
+            --line: #d7e0e8;
+            --brand: #0b5cab;
+            --brand-dark: #083b6f;
+            --shadow: 0 18px 44px rgba(18, 48, 77, 0.08);
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --max-width: 1120px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(11, 92, 171, 0.12), transparent 32%),
+                linear-gradient(180deg, #f9fbfd 0%, var(--bg) 100%);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--brand);
+        }
+
+        .page {
+            width: min(calc(100% - 32px), var(--max-width));
+            margin: 0 auto;
+            padding: 40px 0 64px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+            color: #ffffff;
+            padding: 48px;
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: auto -120px -120px auto;
+            width: 320px;
+            height: 320px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.82rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 18px 0 14px;
+            font-size: clamp(2rem, 4vw, 3.4rem);
+            line-height: 1.12;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 820px;
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 1.02rem;
+        }
+
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .meta span {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 999px;
+            padding: 10px 14px;
+            font-size: 0.95rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 300px minmax(0, 1fr);
+            gap: 28px;
+            margin-top: 28px;
+            align-items: start;
+        }
+
+        .panel,
+        .content {
+            background: var(--surface);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+        }
+
+        .panel {
+            padding: 24px;
+            position: sticky;
+            top: 24px;
+        }
+
+        .panel h2 {
+            margin: 0 0 14px;
+            font-size: 1.1rem;
+        }
+
+        .nav-list,
+        .quick-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-list li + li,
+        .quick-list li + li {
+            margin-top: 10px;
+        }
+
+        .nav-list a {
+            display: block;
+            text-decoration: none;
+            color: var(--text);
+            padding: 10px 12px;
+            border-radius: var(--radius-sm);
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-list a:hover,
+        .nav-list a:focus {
+            background: var(--surface-soft);
+            color: var(--brand-dark);
+        }
+
+        .content {
+            padding: 34px;
+        }
+
+        section + section {
+            margin-top: 40px;
+            padding-top: 36px;
+            border-top: 1px solid var(--line);
+        }
+
+        h2 {
+            margin: 0 0 16px;
+            font-size: 1.8rem;
+            line-height: 1.2;
+        }
+
+        h3 {
+            margin: 26px 0 10px;
+            font-size: 1.1rem;
+            line-height: 1.35;
+        }
+
+        p {
+            margin: 0 0 14px;
+            color: var(--muted);
+        }
+
+        ul {
+            margin: 0 0 18px 20px;
+            padding: 0;
+            color: var(--muted);
+        }
+
+        li + li {
+            margin-top: 8px;
+        }
+
+        .intro,
+        .subtle-box,
+        .contact-box {
+            border-radius: var(--radius-md);
+            border: 1px solid var(--line);
+        }
+
+        .intro,
+        .subtle-box {
+            background: var(--surface-soft);
+            padding: 18px 20px;
+        }
+
+        .subtle-box {
+            margin-top: 18px;
+        }
+
+        .contact-box {
+            margin-top: 20px;
+            padding: 22px;
+            background: linear-gradient(180deg, #fbfdff 0%, #f3f8fd 100%);
+        }
+
+        .footer {
+            margin-top: 28px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .panel {
+                position: static;
+            }
+
+            .hero,
+            .content,
+            .panel {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .page {
+                width: min(calc(100% - 20px), var(--max-width));
+                padding: 20px 0 40px;
+            }
+
+            .meta {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header class="hero">
+            <span class="eyebrow">Legal Information</span>
+            <h1>KYF Privacy Policy and Terms &amp; Conditions</h1>
+            <p>
+                KYF, which stands for Know Your Fashion, is a fashion discovery and styling platform
+                developed and operated by Rolaa AI. This page explains what data we collect, why we collect it,
+                how we protect it, and the rules that apply when you use KYF's website, mobile app,
+                expert consultations, chat, video call, and related services.
+            </p>
+            <div class="meta">
+                <span>Product: KYF (Know Your Fashion)</span>
+                <span>Company: Rolaa AI</span>
+                <span>Last Updated: March 24, 2026</span>
+            </div>
+        </header>
+
+        <div class="grid">
+            <aside class="panel">
+                <h2>On This Page</h2>
+                <ul class="nav-list">
+                    <li><a href="#privacy-policy">Privacy Policy</a></li>
+                    <li><a href="#data-deletion">Data Deletion</a></li>
+                    <li><a href="#terms-and-conditions">Terms &amp; Conditions</a></li>
+                    <li><a href="#contact-information">Contact Information</a></li>
+                </ul>
+            </aside>
+
+            <main class="content">
+                <section id="privacy-policy">
+                    <h2>Privacy Policy</h2>
+                    <div class="intro">
+                        <p>
+                            This Privacy Policy applies to KYF (Know Your Fashion), a product owned and operated
+                            by Rolaa AI ("Rolaa AI," "KYF," "we," "us," or "our"). KYF helps users understand
+                            their fashion profile, discover styles that may suit them, connect with experts,
+                            and find nearby malls or salons that may help them complete a look.
+                        </p>
+                        <p>
+                            By accessing or using KYF, you acknowledge that you have read and understood this Privacy Policy.
+                        </p>
+                    </div>
+
+                    <h3>1. Information We Collect</h3>
+                    <p>Depending on the features you use, we may collect the following categories of information:</p>
+                    <ul>
+                        <li><strong>Account and identity information:</strong> name, date of birth, phone number, email address, login credentials, and account identifiers.</li>
+                        <li><strong>Fashion and profile information:</strong> answers to interest questions, style preferences, fashion goals, body type details, size details, and other profile information you choose to provide.</li>
+                        <li><strong>Body measurement data:</strong> measurements or fit-related information that you voluntarily submit so KYF can generate more relevant fashion suggestions.</li>
+                        <li><strong>Photos and media:</strong> a recent photo, profile photo, reference images, or other images you upload for style analysis, look recommendations, or consultation support.</li>
+                        <li><strong>Location information:</strong> approximate or precise location, when you allow it, so we can show nearby malls, salons, or relevant local fashion-related services.</li>
+                        <li><strong>Communication data:</strong> records needed to provide chat, appointment, and expert consultation features, including timestamps, participant identifiers, and session-related technical metadata.</li>
+                        <li><strong>Shared content:</strong> content you choose to send to experts or share through KYF, such as messages, look ideas, comments, images, and preferences.</li>
+                        <li><strong>Device and usage data:</strong> IP address, device identifiers, operating system, app version, log data, crash information, and usage events needed to maintain security and performance.</li>
+                    </ul>
+
+                    <h3>2. Why We Collect This Information</h3>
+                    <p>We collect and use information for legitimate service-related purposes, including to:</p>
+                    <ul>
+                        <li>Create and manage your KYF account.</li>
+                        <li>Understand your fashion preferences and generate personalized style suggestions.</li>
+                        <li>Analyze your uploaded measurements, photos, and profile inputs to recommend styles that may suit you.</li>
+                        <li>Connect you with suitable fashion experts, stylists, or consultants on our platform.</li>
+                        <li>Enable chat, video calls, scheduling, and consultation support.</li>
+                        <li>Show nearby malls, salons, or local fashion-related places when you choose to share location access.</li>
+                        <li>Verify age-related eligibility and obtain parent or guardian involvement where required.</li>
+                        <li>Maintain app functionality, prevent misuse, resolve disputes, and improve user experience.</li>
+                        <li>Comply with legal obligations and protect users, experts, and Rolaa AI from fraud, abuse, or security incidents.</li>
+                    </ul>
+
+                    <h3>3. Permissions We Request</h3>
+                    <p>KYF requests certain device permissions only when needed for a feature you choose to use.</p>
+                    <ul>
+                        <li><strong>Camera or photo access:</strong> to let you upload a recent photo, profile image, or reference look for styling analysis and consultation. Where supported, KYF uses a system photo picker or limited media selection flow instead of requesting broad gallery access.</li>
+                        <li><strong>Location access while using the app:</strong> to help show nearby malls, salons, or related places. Location access is optional, but local discovery features may not work without it. KYF does not require background location for this feature.</li>
+                        <li><strong>Microphone and camera:</strong> to support video consultations and voice-enabled communication features.</li>
+                        <li><strong>Notifications, if enabled:</strong> to send booking updates, expert replies, reminders, and account-related alerts.</li>
+                    </ul>
+                    <p>
+                        If you decline a permission, the core app may still work in a limited form, but the related
+                        feature may become unavailable.
+                    </p>
+
+                    <h3>4. Chat and Video Call Privacy</h3>
+                    <p>
+                        KYF provides end-to-end encrypted chat and video calls. The content of those communications
+                        is intended to be readable or viewable only by the participants in that communication. Rolaa AI
+                        does not ordinarily view, listen to, or monitor the live content of end-to-end encrypted chats
+                        and calls.
+                    </p>
+                    <p>
+                        However, we may still process limited metadata necessary to operate the service, such as account
+                        identifiers, timestamps, session duration, device information, delivery status, abuse reports,
+                        or network diagnostics. Experts who participate in a call or chat can naturally see or hear
+                        the content that you choose to share with them during that session.
+                    </p>
+
+                    <h3>5. How We Share Information</h3>
+                    <p>We do not sell your personal information. We may share information only in limited cases such as:</p>
+                    <ul>
+                        <li><strong>With experts on the platform:</strong> when required to provide a consultation, answer your questions, or suggest styles that may fit you.</li>
+                        <li><strong>With service providers:</strong> for hosting, security, analytics, messaging infrastructure, and customer support.</li>
+                        <li><strong>With professional advisors:</strong> such as auditors, lawyers, accountants, or insurers where reasonably necessary.</li>
+                        <li><strong>With authorities or regulators:</strong> where required by law, court order, government request, or where necessary to protect rights, safety, or the platform.</li>
+                        <li><strong>During a business transfer:</strong> if Rolaa AI is involved in a merger, acquisition, restructuring, financing, or sale of assets.</li>
+                    </ul>
+                    <p>
+                        We do not use your uploaded photos, body measurements, or personal profile information for sale to data brokers,
+                        and we do not share them for unrelated third-party advertising.
+                    </p>
+
+                    <h3>6. Use of Photos, Measurements, and Style Answers</h3>
+                    <p>
+                        Photos, measurement data, and style-related questionnaire answers are central to the KYF service.
+                        We use them to analyze your fashion profile, produce style suggestions, help experts advise you,
+                        and improve the relevance of your fashion experience.
+                    </p>
+                    <p>
+                        Please upload only photos and information that you have the right to share. Do not upload another
+                        person's image or personal details without proper permission.
+                    </p>
+
+                    <h3>7. Children, Minors, and Parent Guidance</h3>
+                    <p>
+                        KYF is a general-audience fashion platform and is not intended to encourage unsupervised use by children.
+                        If KYF is used for a child or minor, it should be done only with the knowledge, guidance, and consent
+                        of a parent or legal guardian.
+                    </p>
+                    <ul>
+                        <li>A parent or guardian should provide consent before a child or minor's photo, measurements, date of birth, or other personal information is submitted.</li>
+                        <li>A parent or guardian should supervise expert consultations, style suggestions, and communication features used on behalf of a child.</li>
+                        <li>We do not knowingly use a child or minor's personal data for sale to data brokers or for behavioral advertising.</li>
+                        <li>If we learn that personal data from a child was submitted without the required consent, we may restrict the account and delete the relevant data where appropriate.</li>
+                    </ul>
+
+                    <h3 id="data-deletion">8. Data Retention and Deletion</h3>
+                    <p>
+                        We keep personal information only for as long as necessary to provide KYF services, maintain account
+                        history, resolve disputes, prevent fraud, comply with legal obligations, and enforce our agreements.
+                    </p>
+                    <p>
+                        You may request deletion of your account or personal data by contacting us at
+                        <a href="mailto:rolaa.ai12345@gmail.com">rolaa.ai12345@gmail.com</a>. To help us process a deletion
+                        request safely, please contact us from your registered email address and mention the subject line
+                        "KYF Account Deletion Request."
+                    </p>
+
+                    <h3>9. Security Measures</h3>
+                    <p>
+                        We use reasonable administrative, technical, and organizational safeguards designed to protect
+                        your information from unauthorized access, loss, misuse, alteration, or disclosure. Even so,
+                        no internet-based system can be guaranteed to be fully secure at all times.
+                    </p>
+
+                    <h3>10. Your Choices and Rights</h3>
+                    <p>Depending on applicable law, you may have rights to:</p>
+                    <ul>
+                        <li>Access the personal information we hold about you.</li>
+                        <li>Request correction of inaccurate or incomplete data.</li>
+                        <li>Request deletion of your personal information, subject to legal or operational exceptions.</li>
+                        <li>Withdraw consent for optional processing activities.</li>
+                        <li>Object to certain processing or request a copy of your data where legally applicable.</li>
+                    </ul>
+                    <p>
+                        To exercise these rights, contact us at
+                        <a href="mailto:rolaa.ai12345@gmail.com">rolaa.ai12345@gmail.com</a>.
+                    </p>
+
+                    <h3>11. Third-Party Services</h3>
+                    <p>
+                        KYF relies on third-party infrastructure or service providers for analytics, hosting,
+                        communications, maps, or consultation support. These providers may process information
+                        on our behalf under contractual or operational safeguards relevant to the service they provide.
+                    </p>
+
+                    <h3>12. Changes to This Privacy Policy</h3>
+                    <p>
+                        We may update this Privacy Policy from time to time. When we do, we will revise the
+                        "Last Updated" date on this page. Continued use of KYF after the updated version becomes
+                        effective means you acknowledge the revised policy.
+                    </p>
+
+                </section>
+
+                <section id="terms-and-conditions">
+                    <h2>Terms &amp; Conditions</h2>
+                    <div class="intro">
+                        <p>
+                            These Terms &amp; Conditions govern your use of KYF (Know Your Fashion), including its website,
+                            mobile app, consultations, chat, video calls, expert interactions, and related services
+                            operated by Rolaa AI.
+                        </p>
+                    </div>
+
+                    <h3>1. Acceptance of Terms</h3>
+                    <p>
+                        By accessing or using KYF, you agree to be bound by these Terms &amp; Conditions and our Privacy Policy.
+                        If you do not agree, you should not use the service.
+                    </p>
+
+                    <h3>2. Eligibility</h3>
+                    <p>
+                        You must have legal capacity to use KYF. If you are a minor, your use of KYF must be supervised
+                        and authorized by a parent or legal guardian. If you use KYF on behalf of another person, including
+                        a child, you confirm that you have authority to provide the relevant information and permissions.
+                    </p>
+
+                    <h3>3. Nature of the Service</h3>
+                    <p>
+                        KYF is a fashion and styling assistance platform. We use questionnaires, user-submitted images,
+                        body measurements, algorithmic analysis, and expert guidance to suggest looks, style directions,
+                        or fashion-related recommendations that may suit a user.
+                    </p>
+                    <p>
+                        KYF does not guarantee a particular fashion outcome, commercial result, body fit, or personal preference match.
+                        Styling recommendations are subjective and should be treated as guidance, not certainty.
+                    </p>
+
+                    <h3>4. Expert Consultations</h3>
+                    <p>
+                        KYF may connect users with fashion experts, stylists, or consultants through chat, video call,
+                        or other communication tools. Expert suggestions reflect the expert's opinion and the information
+                        available at the time of consultation.
+                    </p>
+                    <p>
+                        Rolaa AI is not responsible for whether a user ultimately likes, purchases, or benefits from any suggested
+                        fashion item, salon service, or mall recommendation.
+                    </p>
+
+                    <h3>5. Account Responsibilities</h3>
+                    <ul>
+                        <li>You must provide accurate and current information.</li>
+                        <li>You are responsible for safeguarding your account credentials.</li>
+                        <li>You are responsible for the activity carried out through your account unless caused by our fault.</li>
+                        <li>You must notify us promptly if you suspect unauthorized access or misuse.</li>
+                    </ul>
+
+                    <h3>6. Acceptable Use Rules</h3>
+                    <p>You agree not to:</p>
+                    <ul>
+                        <li>Use KYF for unlawful, abusive, fraudulent, defamatory, or harmful purposes.</li>
+                        <li>Upload false, misleading, explicit, infringing, or unauthorized images or data.</li>
+                        <li>Impersonate another person or upload another person's personal information without permission.</li>
+                        <li>Harass experts, staff, or other users, or misuse chat and video features.</li>
+                        <li>Attempt to interfere with system security, reverse engineer the platform, or access KYF in an unauthorized way.</li>
+                    </ul>
+
+                    <h3>7. User Content</h3>
+                    <p>
+                        You retain ownership of the content you submit to KYF. However, by uploading photos, style answers,
+                        messages, or other content, you grant Rolaa AI a limited, non-exclusive, worldwide, royalty-free
+                        license to host, process, analyze, store, and display that content solely to operate, secure,
+                        improve, and provide the KYF service in line with our Privacy Policy.
+                    </p>
+                    <p>
+                        You confirm that you have all rights and permissions needed to share that content with us and,
+                        where relevant, with the selected expert or consultation participant.
+                    </p>
+
+                    <h3>8. Chat, Calls, and Shared Sessions</h3>
+                    <p>
+                        KYF offers end-to-end encrypted chat and video calls. Rolaa AI does not ordinarily
+                        access the live content of such end-to-end encrypted communications. However, the people who join
+                        the session with you, such as experts or invited participants, will be able to see, hear, or receive
+                        what you share during that session.
+                    </p>
+                    <p>
+                        You are responsible for what you choose to say, show, or share during a consultation or private chat.
+                    </p>
+
+                    <h3>9. Location-Based Suggestions</h3>
+                    <p>
+                        If you allow location access, KYF may show nearby malls, salons, or related local suggestions.
+                        These suggestions are for convenience only. Rolaa AI does not own or control those third-party places
+                        and is not responsible for their services, quality, pricing, availability, or outcomes.
+                    </p>
+
+                    <h3>10. Children and Minor Profiles</h3>
+                    <p>
+                        If KYF is used for a child or minor, the parent or legal guardian remains responsible for consent,
+                        supervision, and any information submitted on the child's behalf. We may restrict or remove access
+                        where we believe required parent or guardian authorization is missing.
+                    </p>
+
+                    <h3>11. Intellectual Property</h3>
+                    <p>
+                        The KYF platform, including its branding, software, design, text, graphics, workflows, and non-user
+                        content, is owned by or licensed to Rolaa AI and protected by applicable intellectual property laws.
+                        Except as expressly permitted, you may not copy, distribute, modify, scrape, or commercially exploit
+                        the platform or its materials.
+                    </p>
+
+                    <h3>12. Suspension and Termination</h3>
+                    <p>
+                        We may suspend, restrict, or terminate access to KYF if we reasonably believe that you violated these
+                        Terms, created security or legal risk, harmed other users, abused consultation features, or used the
+                        platform in an improper manner.
+                    </p>
+
+                    <h3>13. Disclaimer of Warranties</h3>
+                    <p>
+                        To the maximum extent permitted by law, KYF is provided on an "as is" and "as available" basis.
+                        Rolaa AI does not guarantee uninterrupted availability, error-free operation, expert availability,
+                        or that every style recommendation will meet your expectations.
+                    </p>
+
+                    <h3>14. Limitation of Liability</h3>
+                    <p>
+                        To the fullest extent permitted by law, Rolaa AI and its affiliates, founders, employees, experts,
+                        contractors, and partners will not be liable for any indirect, incidental, special, consequential,
+                        or punitive damages, or for any loss of profits, goodwill, data, or business opportunity arising
+                        from your use of KYF.
+                    </p>
+                    <p>
+                        Where liability cannot be excluded, it will be limited to the amount you paid, if any, for the
+                        specific service giving rise to the claim during the 12 months before the event giving rise to liability.
+                    </p>
+
+                    <h3>15. Changes to These Terms</h3>
+                    <p>
+                        We may revise these Terms from time to time. When we do, we will update the "Last Updated" date on
+                        this page. Your continued use of KYF after the revised Terms become effective means you accept the changes.
+                    </p>
+
+                    <h3>16. Governing Law</h3>
+                    <p>
+                        These Terms will be governed by the laws applicable to Rolaa AI's place of establishment, subject to
+                        any mandatory rights you may have under applicable law.
+                    </p>
+
+                    <div class="subtle-box">
+                        <p>
+                            KYF provides fashion and styling guidance only. It is not a medical, psychological, legal,
+                            or emergency service. Please use your own judgment before acting on any recommendation.
+                        </p>
+                    </div>
+                </section>
+
+                <section id="contact-information">
+                    <h2>Contact Information</h2>
+                    <p>
+                        For questions, complaints, account deletion requests, or privacy concerns related to KYF,
+                        please contact us using the details below.
+                    </p>
+
+                    <div class="contact-box">
+                        <ul class="quick-list">
+                            <li><strong>Company Name:</strong> Rolaa AI</li>
+                            <li><strong>Product Name:</strong> KYF (Know Your Fashion)</li>
+                            <li><strong>Email:</strong> <a href="mailto:rolaa.ai12345@gmail.com">rolaa.ai12345@gmail.com</a></li>
+                            <li><strong>Account Deletion:</strong> Send your request from your registered email with the subject "KYF Account Deletion Request".</li>
+                            <li><strong>Address:</strong> To be updated</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+    </div>
+</body>
+</html>
